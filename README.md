@@ -1,8 +1,12 @@
 # 社媒编辑部
 
-[下载 v3.0.0 安装包](https://github.com/wuwei-rkc/cn-social-studio/releases/download/v3.0.0/cn-social-studio-3.0.0.zip) · [查看技能说明](SKILL.md)
+**简体中文** · [English](README.en.md)
+
+[下载 v3.0.0 安装包](https://github.com/wuwei-rkc/cn-social-studio/releases/download/v3.0.0/cn-social-studio-3.0.0.zip) · [技能说明](SKILL.md)
 
 把一份产品资料改成适合不同平台的内容。你可以先交给它几篇自己写过的帖子，让它归纳常用语气，再从选题、起草一路做到评论回复和发布后复盘。
+
+> **使用准备**　第一次使用时，给出一个目标平台、一份素材和一个内容目标。想保留个人口吻，可以再附两篇自己写过的帖子。
 
 ## 一份素材，三种写法
 
